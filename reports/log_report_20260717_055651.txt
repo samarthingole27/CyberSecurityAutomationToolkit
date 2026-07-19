@@ -1,0 +1,9 @@
+===== LOG ANALYSIS REPORT =====
+
+Log File : D:\CyberSecurityAutomationToolkit\sample_logs\system.log
+Analysis Time : 2026-07-17 05:56:51.032992
+
+INFO : 4
+WARNING : 2
+ERROR : 2
+TOTAL : 8
